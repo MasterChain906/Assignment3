@@ -1,0 +1,415 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Syne:wght@700&display=swap');
+
+/* =============================================
+   CSS Custom Properties
+   ============================================= */
+:root {
+  --bg:      #0a1a0f;
+  --bg2:     #0f2e1a;
+  --accent:  #34d399;
+  --accent2: #6ee7b7;
+  --text:    #ecfdf5;
+  --muted:   rgba(236, 253, 245, 0.6);
+  --border:  rgba(52, 211, 153, 0.18);
+
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* =============================================
+   Base / Reset
+   ============================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-family: var(--font-head);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--accent2);
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+p:last-child { margin-bottom: 0; }
+
+em { font-style: italic; }
+
+/* =============================================
+   Bootstrap Navbar Overrides
+   ============================================= */
+#main-nav {
+  background-color: rgba(10, 26, 15, 0.95);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.brand-name {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--accent) !important;
+}
+
+#main-nav .nav-link {
+  color: var(--accent2) !important;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 20px 0;
+  margin-left: 28px;
+}
+
+#main-nav .nav-link:hover {
+  color: var(--text) !important;
+  text-decoration: none;
+}
+
+/* Toggler icon colour */
+.navbar-toggler {
+  border-color: var(--border);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(52,211,153,0.9)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Collapsed menu background */
+#navMenu.show {
+  background-color: var(--bg2);
+  padding: 8px 0 16px;
+}
+
+#navMenu.show .nav-link {
+  margin-left: 8px;
+  padding: 10px 0;
+}
+
+/* =============================================
+   Hero / About Section
+   ============================================= */
+.hero-section {
+  padding: 72px 0 64px;
+}
+
+.photo-wrap img {
+  display: block;
+  width: 240px;
+  height: 240px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  margin: 0 auto;
+}
+
+.tagline {
+  color: var(--accent2);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.hero-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* =============================================
+   Buttons
+   ============================================= */
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.btn-solid {
+  background-color: var(--accent);
+  color: #0a1a0f;
+}
+
+.btn-solid:hover {
+  background-color: var(--accent2);
+  text-decoration: none;
+  color: #0a1a0f;
+}
+
+.btn-ghost {
+  border: 1px solid var(--border);
+  color: var(--accent);
+}
+
+.btn-ghost:hover {
+  background-color: rgba(52, 211, 153, 0.08);
+  text-decoration: none;
+}
+
+/* =============================================
+   Accent & Labels
+   ============================================= */
+.accent {
+  color: var(--accent);
+}
+
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent2);
+  margin-bottom: 8px;
+}
+
+/* =============================================
+   Card Sections
+   ============================================= */
+.card-section {
+  padding: 56px 0;
+  border-top: 1px solid var(--border);
+}
+
+/* =============================================
+   Custom Lists (overrides Bootstrap resets)
+   ============================================= */
+.custom-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.custom-list li {
+  color: var(--muted);
+  font-size: 0.95rem;
+  padding-left: 18px;
+  position: relative;
+}
+
+.custom-list li::before {
+  content: '·';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* =============================================
+   Interest Cards
+   ============================================= */
+.interest-card {
+  background-color: rgba(15, 46, 26, 0.4);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  height: 100%;
+  transition: border-color 0.2s;
+}
+
+.interest-card:hover {
+  border-color: rgba(52, 211, 153, 0.4);
+}
+
+.interest-icon {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.interest-card p {
+  margin-bottom: 0;
+  font-size: 0.92rem;
+}
+
+/* =============================================
+   Social Links
+   ============================================= */
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background-color: rgba(15, 46, 26, 0.4);
+  color: var(--text);
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.social-link:hover {
+  border-color: rgba(52, 211, 153, 0.4);
+  background-color: rgba(52, 211, 153, 0.07);
+  text-decoration: none;
+  color: var(--text);
+}
+
+.social-link .arrow {
+  color: var(--accent);
+  margin-left: auto;
+}
+
+/* =============================================
+   Footer
+   ============================================= */
+#site-footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 24px;
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: var(--accent2);
+}
+
+#site-footer p {
+  color: var(--accent2);
+  margin-bottom: 0;
+}
+
+.footer-email {
+  color: var(--accent2);
+}
+
+/* =============================================
+   Media Queries
+   ============================================= */
+
+/* Mobile — ≤ 576px */
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
+
+  .hero-section {
+    padding: 40px 0 32px;
+  }
+
+  .photo-wrap img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .card-section {
+    padding: 36px 0;
+  }
+
+  .interest-card {
+    padding: 14px;
+  }
+
+  #site-footer {
+    padding: 20px 16px;
+  }
+}
+
+/* Tablet — ≤ 768px */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.85rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  .hero-section {
+    padding: 52px 0 44px;
+  }
+
+  .card-section {
+    padding: 44px 0;
+  }
+
+  .photo-wrap img {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+/* Desktop — ≥ 992px */
+@media (min-width: 992px) {
+  h1 {
+    font-size: 2.4rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .hero-section {
+    padding: 80px 0 72px;
+  }
+
+  .card-section {
+    padding: 64px 0;
+  }
+
+  .photo-wrap img {
+    width: 240px;
+    height: 240px;
+  }
+}

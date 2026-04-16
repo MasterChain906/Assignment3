@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Azamat Tagay">
+  <title>Assignment 4 — Azamat Tagay</title>
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="site-header">
+    <!-- Bootstrap Navbar (responsive — collapses on mobile) -->
+    <nav class="navbar navbar-expand-lg" id="main-nav">
+      <div class="container">
+        <a class="navbar-brand brand-name" href="#">Azamat Tagay</a>
+
+        <!-- Hamburger toggler (visible on mobile) -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navMenu"
+                aria-controls="navMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav links (collapse on small screens) -->
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#studies">Studies</a></li>
+            <li class="nav-item"><a class="nav-link" href="#interests">Interests</a></li>
+            <li class="nav-item"><a class="nav-link" href="#socials">Socials</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero / About Section -->
+    <section id="about" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+
+          <!-- Photo column: full-width on mobile, auto on desktop -->
+          <div class="col-12 col-md-auto text-center">
+            <div class="photo-wrap">
+              <img
+                src="https://raw.githubusercontent.com/MasterChain906/-/refs/heads/main/photo_2026-03-28_18-20-19.jpg"
+                alt="My photo"
+              >
+            </div>
+          </div>
+
+          <!-- Text column: fills remaining space -->
+          <div class="col-12 col-md">
+            <div class="section-label">Smart Technology · AITU</div>
+            <h1>Hi, I'm <span class="accent">Azamat</span> 👋</h1>
+            <p class="tagline">Student · Astana IT University</p>
+            <p>
+              I study under the Smart Technology program and enjoy working with real circuits.
+              In my free time I watch movies and my favourite
+              <a href="https://www.youtube.com" target="_blank">YouTube</a> channels.
+            </p>
+            <p>
+              I grew up in <a href="https://www.youtube.com/watch?v=BUqLJw2V5wk" target="_blank">Shymkent</a>
+              and moved to Astana at 16 to study at university.
+            </p>
+            <div class="hero-btns">
+              <a href="#studies" class="btn btn-solid me-2">My Studies</a>
+              <a href="mailto:241082@astanait.edu.kz" class="btn btn-ghost">Contact</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Studies Section -->
+    <section class="card-section" id="studies">
+      <div class="container">
+        <div class="section-label">02 — Studies</div>
+        <h2>My Courses</h2>
+
+        <!-- Bootstrap 2-column grid: stacks on mobile -->
+        <div class="row gy-4">
+          <div class="col-12 col-md-6">
+            <h3>Courses I Enjoyed</h3>
+            <ul class="custom-list">
+              <li>Discrete Mathematics</li>
+              <li>Digital Electronics</li>
+              <li>Computer Networks</li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-6">
+            <h3>6th Trimester</h3>
+            <ol class="custom-list">
+              <li>Embedded Systems Design</li>
+              <li>Academic Writing</li>
+              <li>Digital Signal Processing</li>
+              <li>WEB Technologies 1</li>
+              <li>Computer Networks Security</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section class="card-section" id="interests">
+      <div class="container">
+        <div class="section-label">03 — Interests</div>
+        <h2>What I Love</h2>
+
+        <!-- 3-column grid on desktop, 2 on tablet, 1 on mobile -->
+        <div class="row gy-3">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="interest-card">
+              <div class="interest-icon">🎬</div>
+              <p>Watching movies</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="interest-card">
+              <div class="interest-icon">🎮</div>
+              <p>Playing games — CS2, Resident Evil</p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="interest-card">
+              <div class="interest-icon">🎵</div>
+              <p>
+                <a href="https://www.youtube.com/watch?v=uIS6H-JxOXE" target="_blank">Listening to music</a>
+              </p>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="interest-card">
+              <div class="interest-icon">📚</div>
+              <p>
+                Reading — <em>Anxious People</em> by Fredrik Backman;
+                <em>The Richest Man in Babylon</em> by George Clason
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Socials Section -->
+    <section class="card-section" id="socials">
+      <div class="container">
+        <div class="section-label">04 — Socials</div>
+        <h2>Find Me Online</h2>
+
+        <!-- Responsive 3-column grid for social links -->
+        <div class="row gy-3">
+          <div class="col-12 col-md-4">
+            <a href="https://www.instagram.com/kanatuly__a/" target="_blank" class="social-link">
+              <span>Instagram</span>
+              <span class="arrow">↗</span>
+            </a>
+          </div>
+          <div class="col-12 col-md-4">
+            <a href="https://pixelcrux.com/Clash_of_Clans/Profile/App?tag=8GY2990CR" target="_blank" class="social-link">
+              <span>Clash of Clans</span>
+              <span class="arrow">↗</span>
+            </a>
+          </div>
+          <div class="col-12 col-md-4">
+            <a href="https://t.me/Azekee0" class="social-link" target="_blank">
+              <span>Telegram</span>
+              <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="site-footer">
+    <div class="container text-center">
+      <p>
+        Contact me:
+        <a href="mailto:241082@astanait.edu.kz" class="footer-email">241082@astanait.edu.kz</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (needed for navbar collapse) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
